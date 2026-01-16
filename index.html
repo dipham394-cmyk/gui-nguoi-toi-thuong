@@ -1,0 +1,73 @@
+Notepad++ v8.9 security enhancement, new improvements, regression fixes & bug-fixes:
+
+0. Remove Notepad++ self-singed certificate signature, use only the certificate issued by GlobalSign.
+1. Log security errors automatically while auto-updating in "%LOCALAPPDATA%\Notepad++\log\securityError.log".
+2. Fix jarring color regression in dark mode (introduced in v8.8.9).
+3. Fix "/noUpdater" installer option not working if updater was previously installed.
+4. Fix column mode edit undo regression (introduced in v8.8.9).
+5. Fix issue where an empty file opened without encoding under a UTF-8 system codepage.
+6. Add makefile function list parser.
+7. Improve performance & add missing file ext. from langs.model.xml to langs.xml.
+8. Improve "Open containing folder in Explorer" command to avoid creating Explorer process.
+9. Allow refresh mouse scroll amount according to OS settings changes.
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.9/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gửi người tôi thương</title>
+    <style>
+        body { text-align: center; font-family: 'Arial', sans-serif; background-color: #ffebee; display: flex; flex-direction: column; justify-content: center; height: 100vh; overflow: hidden; }
+        h1 { color: #d32f2f; font-size: 2rem; }
+        .hearts { font-size: 50px; margin: 20px; }
+        .btn-group { margin-top: 30px; position: relative; }
+        button { padding: 15px 30px; font-size: 1.2rem; border: none; border-radius: 25px; cursor: pointer; transition: 0.3s; }
+        #yes { background-color: #ff4081; color: white; margin-right: 10px; }
+        #no { background-color: #9e9e9e; color: white; position: absolute; }
+    </style>
+</head>
+<body>
+
+    <h1>Tớ thích cậu lâu lắm rồi, <br> làm người yêu tớ nhé? ❤️</h1>
+    
+    <div class="hearts">💖✨🌹</div>
+
+    <div class="btn-group">
+        <button id="yes" onclick="success()">Đồng ý!</button>
+        <button id="no" onmouseover="moveButton()">Không</button>
+    </div>
+
+    <script>
+        // Hàm khi nhấn Đồng ý
+        function success() {
+            alert("Tớ biết mà! ❤️ Hẹn gặp cậu tối nay nhé!");
+            window.location.href = "https://m.me"; // Đổi thành link Messenger của bạn
+        }
+
+        // Hàm làm nút "Không" chạy trốn khi di chuột vào (trên điện thoại là khi chạm)
+        function moveButton() {
+            var x = Math.random() * (window.innerWidth - 100);
+            var y = Math.random() * (window.innerHeight - 100);
+            var btnNo = document.getElementById('no');
+            btnNo.style.left = x + 'px';
+            btnNo.style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>
